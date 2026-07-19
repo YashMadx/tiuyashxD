@@ -1,0 +1,6 @@
+{
+  "name": "EPUB Reader",
+  "description": "A clean, modern, and highly customizable EPUB file reader with bookmarking, progress tracking, and reader themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
